@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    overflow:hidden;
+}
+
+.game{
+    width:100%;
+    height:100vh;
+    background-image:url("https://i.pinimg.com/originals/2d/b8/7a/2db87aace70d1da18100317a2dafc681.gif");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.character{
+    position:absolute;
+    bottom:20px;
+    width:250px;
+}
+
+.left{
+    left:50px;
+}
+
+.right{
+    right:50px;
+}
+
+.alertBox{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:black;
+    color:white;
+    padding:20px 40px;
+    font-size:30px;
+    border-radius:10px;
+    display:none;
+    z-index:10;
+}
